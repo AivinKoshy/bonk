@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Bonk</string>
+    <string name="accessibility_service_desc">Monitors continuous watch time on YouTube Shorts and Instagram Reels to trigger periodic fullscreen reminders and break doomscrolling loops.</string>
+</resources>
