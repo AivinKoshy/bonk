@@ -1,10 +1,13 @@
 # Bonk 🛑🔨
 
-**Bonk** is a lightweight, distraction-free Android digital wellbeing utility designed to break mindless short-form video doomscrolling on **Instagram Reels** and **YouTube Shorts** (including ReVanced & Morphe YouTube).
+> [!WARNING]
+> **Work in Progress (WIP)** — This project is actively under development. Features, UI, and behavior are still evolving and may change frequently.
+
+**Bonk** is a lightweight, distraction-free Android digital wellbeing utility (built with Kotlin and Jetpack Compose) designed to break mindless short-form video doomscrolling on **Instagram Reels** and **YouTube Shorts** (including ReVanced & Morphe YouTube).
 
 ---
 
-## Features
+## Planned & Current Features
 
 - ⏱ **Session Limit Tracker**: Configurable unbroken watch-time limit before intervention.
 - 💨 **Snappy 0ms Launcher Detection**: Dismisses tracking immediately when you switch apps or go Home.
@@ -22,6 +25,6 @@ Bonk uses:
 
 ---
 
-## Download
+## Status
 
-Grab the latest APK from the [Releases](https://github.com/AivinKoshy/bonk/releases) section.
+Currently in active development — check back soon for updated builds and documentation.
